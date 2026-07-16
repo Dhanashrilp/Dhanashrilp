@@ -1,6 +1,6 @@
  # Hi, I'm Dhanashri Patankar 👋
 
-💼 Data Analyst with 4.5+ years of experience in the BFSI domain, specializing in SQL, Power BI, data analysis, and reporting. Passionate about transforming complex datasets into actionable business insights through interactive dashboards and analytical solutions.
+💼 Data Analytics Enthusiast with 4.5+ years of experience in the BFSI domain, specializing in SQL, Power BI, data analysis, and reporting. Passionate about transforming complex datasets into actionable business insights through interactive dashboards and analytical solutions.
 - 🔭 I’m currently building real-world Data Analytics projects using SQL, Python and Power BI
 - 🌱 I’m currently learning Python for Data Analytics and Machine Learning.
 - 👯 I’m open to collaborating on Data Analytics and Business Intelligence projects.
